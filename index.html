@@ -12,6 +12,10 @@
     />
     <link
       rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+    />
+    <link
+      rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
     />
     <link rel="stylesheet" href="style.css" />
@@ -19,10 +23,10 @@
 
   <body>
     <div class="container-site">
-      <div class="hero">
+      <div class="hero" id="beranda">
         <nav class="navbar navbar-expand-lg pt-5">
           <div class="container">
-            <a class="navbar-brand" href="#">
+            <a class="navbar-brand" href="#beranda">
               <i class="fa-regular fa-house"></i>
               <span class="brand-name">NUSAProperty</span>
             </a>
@@ -40,34 +44,16 @@
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
               <ul class="navbar-nav ms-auto">
                 <li class="nav-item">
-                  <a class="nav-link" aria-current="page" href="#">Beranda </a>
+                  <a class="nav-link" href="#beranda">Beranda</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" href="#">Property</a>
+                  <a class="nav-link" href="#properti">Property</a>
                 </li>
                 <li class="nav-item">
-                  <a
-                    class="nav-link"
-                    href="#"
-                    role="button"
-                    data-bs-toggle="dropdown"
-                    aria-expanded="false"
-                  >
-                    Tentang Kami
-                  </a>
-                  <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="#">Action</a></li>
-                    <li>
-                      <a class="dropdown-item" href="#">Another action</a>
-                    </li>
-                    <li><hr class="dropdown-divider" /></li>
-                    <li>
-                      <a class="dropdown-item" href="#">Something else here</a>
-                    </li>
-                  </ul>
+                  <a class="nav-link" href="#tentang">Tentang Kami</a>
                 </li>
                 <li class="nav-item">
-                  <a class="nav-link" aria-disabled="true">Kontak</a>
+                  <a class="nav-link" href="#kontak">Kontak</a>
                 </li>
               </ul>
             </div>
@@ -88,7 +74,176 @@
       </div>
     </div>
 
-    <div class="featured-property">
+    <section
+      id="properti"
+      class="home-properties-section"
+      aria-label="Properti pilihan"
+    >
+      <div class="home-property-intro">
+        <span class="home-property-eyebrow">Koleksi Property</span>
+        <h2 class="home-property-intro-title">
+          Temukan hunian yang terasa seperti rumah
+        </h2>
+        <p class="home-property-intro-description">
+          Pilihan rumah dan vila di lokasi strategis, dikurasi untuk membantu
+          Anda menemukan tempat yang sesuai dengan kebutuhan dan gaya hidup.
+        </p>
+      </div>
+      <div class="swiper home-property-slider">
+        <div class="swiper-wrapper">
+          <article class="home-property-card swiper-slide">
+            <div class="home-property-image-wrap">
+              <img
+                class="home-property-image"
+                src="aset/property-1.jpg"
+                alt="Vila modern dengan kolam renang dan pemandangan laut"
+                loading="lazy"
+              />
+              <span class="home-property-badge">Unggulan</span>
+            </div>
+            <div class="home-property-content">
+              <p class="home-property-location">Pantai Indah Kapuk, Jakarta Utara</p>
+              <h2 class="home-property-name">Vila Samudra</h2>
+              <div class="home-property-specs">
+                <span>4 kamar tidur</span>
+                <span>2 kamar mandi</span>
+              </div>
+              <div class="home-property-price-row">
+                <span class="home-property-price-label">Harga property</span>
+                <span class="home-property-price">Rp 8,5 M</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="home-property-card swiper-slide">
+            <div class="home-property-image-wrap">
+              <img
+                class="home-property-image"
+                src="aset/property-2.jpg"
+                alt="Rumah modern dengan halaman hijau di Bandung"
+                loading="lazy"
+              />
+              <span class="home-property-badge">Populer</span>
+            </div>
+            <div class="home-property-content">
+              <p class="home-property-location">Setiabudi, Bandung</p>
+              <h2 class="home-property-name">Rumah Setiabudi</h2>
+              <div class="home-property-specs">
+                <span>3 kamar tidur</span>
+                <span>2 kamar mandi</span>
+              </div>
+              <div class="home-property-price-row">
+                <span class="home-property-price-label">Harga property</span>
+                <span class="home-property-price">Rp 4,2 M</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="home-property-card swiper-slide">
+            <div class="home-property-image-wrap">
+              <img
+                class="home-property-image"
+                src="aset/property-3.jpg"
+                alt="Vila minimalis di tengah suasana hijau"
+                loading="lazy"
+              />
+              <span class="home-property-badge">Terverifikasi</span>
+            </div>
+            <div class="home-property-content">
+              <p class="home-property-location">Canggu, Kabupaten Badung, Bali</p>
+              <h2 class="home-property-name">Vila Cemara</h2>
+              <div class="home-property-specs">
+                <span>3 kamar tidur</span>
+                <span>1 kamar mandi</span>
+              </div>
+              <div class="home-property-price-row">
+                <span class="home-property-price-label">Harga property</span>
+                <span class="home-property-price">Rp 3,75 M</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="home-property-card swiper-slide">
+            <div class="home-property-image-wrap">
+              <img
+                class="home-property-image"
+                src="aset/property-4.jpg"
+                alt="Vila modern dengan kolam renang dan pemandangan laut"
+                loading="lazy"
+              />
+              <span class="home-property-badge">Unggulan</span>
+            </div>
+            <div class="home-property-content">
+              <p class="home-property-location">Pantai Indah Kapuk, Jakarta Utara</p>
+              <h2 class="home-property-name">Vila Samudra</h2>
+              <div class="home-property-specs">
+                <span>4 kamar tidur</span>
+                <span>2 kamar mandi</span>
+              </div>
+              <div class="home-property-price-row">
+                <span class="home-property-price-label">Harga property</span>
+                <span class="home-property-price">Rp 8,5 M</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="home-property-card swiper-slide">
+            <div class="home-property-image-wrap">
+              <img
+                class="home-property-image"
+                src="aset/property-5.jpg"
+                alt="Rumah modern dengan halaman hijau di Bandung"
+                loading="lazy"
+              />
+              <span class="home-property-badge">Populer</span>
+            </div>
+            <div class="home-property-content">
+              <p class="home-property-location">Setiabudi, Bandung</p>
+              <h2 class="home-property-name">Rumah Setiabudi</h2>
+              <div class="home-property-specs">
+                <span>3 kamar tidur</span>
+                <span>2 kamar mandi</span>
+              </div>
+              <div class="home-property-price-row">
+                <span class="home-property-price-label">Harga property</span>
+                <span class="home-property-price">Rp 4,2 M</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="home-property-card swiper-slide">
+            <div class="home-property-image-wrap">
+              <img
+                class="home-property-image"
+                src="aset/property-6.jpg"
+                alt="Vila minimalis di tengah suasana hijau"
+                loading="lazy"
+              />
+              <span class="home-property-badge">Terverifikasi</span>
+            </div>
+            <div class="home-property-content">
+              <p class="home-property-location">Canggu, Kabupaten Badung, Bali</p>
+              <h2 class="home-property-name">Vila Cemara</h2>
+              <div class="home-property-specs">
+                <span>3 kamar tidur</span>
+                <span>1 kamar mandi</span>
+              </div>
+              <div class="home-property-price-row">
+                <span class="home-property-price-label">Harga property</span>
+                <span class="home-property-price">Rp 3,75 M</span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+      <p class="home-property-note">
+        Informasi harga dan ketersediaan dapat berubah. Hubungi tim kami untuk
+        detail terbaru.
+      </p>
+    </section>
+
+    <div class="featured-property" id="tentang">
       <!-- Gambar & Badge -->
       <div class="img-featured-property">
         <img src="aset/feature-house.jpg" alt="Rumah Modern NusaProperti" />
@@ -143,11 +298,127 @@
       </div>
     </div>
 
+    <button
+      class="back-to-top"
+      id="back-to-top"
+      type="button"
+      aria-label="Kembali ke atas"
+      title="Kembali ke atas"
+      aria-hidden="true"
+      tabindex="-1"
+    >
+      <svg
+        width="20"
+        height="20"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="m18 15-6-6-6 6" />
+      </svg>
+    </button>
+
     <script
       src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
       integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
       crossorigin="anonymous"
     ></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+    <script>
+      new Swiper(".home-property-slider", {
+        slidesPerView: 1,
+        spaceBetween: 16,
+        loop: true,
+        pagination: {
+          el: ".home-property-slider .swiper-pagination",
+          clickable: true,
+        },
+        breakpoints: {
+          576: { slidesPerView: 2 },
+          900: { slidesPerView: 3 },
+        },
+      });
+    </script>
+    <script>
+      function initializeNavigationTracking() {
+        const navLinks = document.querySelectorAll(
+          ".navbar-nav .nav-link[href^='#']",
+        );
+        const navSections = Array.from(navLinks)
+          .map((link) => document.querySelector(link.getAttribute("href")))
+          .filter(Boolean);
+
+        function updateActiveNavLink() {
+          const currentPosition = window.scrollY + window.innerHeight * 0.35;
+          let currentSection = navSections[0];
+
+          navSections.forEach((section) => {
+            const sectionTop = section.getBoundingClientRect().top + window.scrollY;
+            if (sectionTop <= currentPosition) {
+              currentSection = section;
+            }
+          });
+
+          navLinks.forEach((link) => {
+            const isActive = link.getAttribute("href") === `#${currentSection.id}`;
+            link.classList.toggle("active", isActive);
+
+            if (isActive) {
+              link.setAttribute("aria-current", "page");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          });
+        }
+
+        window.addEventListener("scroll", updateActiveNavLink, { passive: true });
+        window.addEventListener("resize", updateActiveNavLink);
+        window.addEventListener("hashchange", () => {
+          requestAnimationFrame(updateActiveNavLink);
+        });
+
+        updateActiveNavLink();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener(
+          "DOMContentLoaded",
+          initializeNavigationTracking,
+          { once: true },
+        );
+      } else {
+        initializeNavigationTracking();
+      }
+    </script>
+    <script>
+      const backToTopButton = document.querySelector("#back-to-top");
+
+      function updateBackToTopButton() {
+        const isVisible = window.scrollY > 300;
+        backToTopButton.classList.toggle("is-visible", isVisible);
+        backToTopButton.setAttribute("aria-hidden", String(!isVisible));
+        backToTopButton.tabIndex = isVisible ? 0 : -1;
+      }
+
+      window.addEventListener("scroll", updateBackToTopButton, {
+        passive: true,
+      });
+
+      backToTopButton.addEventListener("click", () => {
+        window.scrollTo({
+          top: 0,
+          behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+            ? "auto"
+            : "smooth",
+        });
+      });
+
+      updateBackToTopButton();
+    </script>
 
     <!-- section -->
 
@@ -268,8 +539,8 @@
           <div class="footer-col">
             <h4 class="footer-heading">Tautan</h4>
             <ul class="footer-links">
-              <li><a href="#">Beranda</a></li>
-              <li><a href="#property">Property</a></li>
+              <li><a href="#beranda">Beranda</a></li>
+              <li><a href="#properti">Property</a></li>
               <li><a href="#tentang">Tentang Kami</a></li>
               <li><a href="#kontak">Kontak</a></li>
             </ul>
